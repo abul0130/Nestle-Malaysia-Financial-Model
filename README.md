@@ -24,14 +24,14 @@ A three-statement financial model and discounted cash flow (DCF) valuation of **
    - `1` = Base case
    - `2` = Bull case
    - `3` = Bear case
-4. Review the yellow assumption cells before relying on the outputs.
+4. Review the assumptions on the **Assumptions** sheet before relying on the outputs.
 5. Confirm that **Checks!C2** reads `ALL OK`.
 
 ## Workbook guide
 
 | Sheet | Purpose |
 |---|---|
-| Cover | Headline outputs, sheet guide, colour code and caveats |
+| Cover | Headline outputs, sheet guide, formatting note and caveats |
 | Assumptions | Scenario control and forecast drivers with rationale |
 | Historical | FY2021–FY2025 reported inputs and sources |
 | IS / BS / CF | Integrated three financial statements |
@@ -41,12 +41,13 @@ A three-statement financial model and discounted cash flow (DCF) valuation of **
 | Checks | Model integrity and forecast reasonableness checks |
 | Dashboard | Scenario-responsive charts |
 
-## Colour code
+## Formatting
 
-- **Blue text** — hardcoded input
-- **Black text** — formula / calculation
-- **Green text** — link to another sheet
-- **Yellow fill** — key assumption to review
+- Black text on a white background throughout the model sheets
+- **Bold text** — headings and key figures
+- Main inputs are on the **Assumptions**, **Historical** and **DCF** sheets
+- Statement and schedule sheets are formula-driven
+- Dashboard charts keep their colours for readability
 
 ## Base-case snapshot
 
